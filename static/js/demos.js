@@ -532,6 +532,30 @@ window.DEMOS = {
      ]
     }
    ]
+  },
+  {
+   "id": "robot_gift_box",
+   "name": "Gift box",
+   "prompt": "The robot gripper closes its two fingers to grip the gift box.",
+   "start": "static/images/starts_single/robot_gift_box.jpg",
+   "refs": [
+    {
+     "id": "rigid",
+     "label": "Rigid",
+     "ref": "static/videos/single/robot_gift_box/rigid/ref.mp4",
+     "outputs": [
+      "static/videos/single/robot_gift_box/rigid/output.mp4"
+     ]
+    },
+    {
+     "id": "deformable",
+     "label": "Deformable",
+     "ref": "static/videos/single/robot_gift_box/deformable/ref.mp4",
+     "outputs": [
+      "static/videos/single/robot_gift_box/deformable/output.mp4"
+     ]
+    }
+   ]
   }
  ],
  "multi": {
